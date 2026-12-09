@@ -88,4 +88,4 @@ OpenAPI digunakan untuk mendokumentasikan semua REST API, jenkins digunakan untu
 | 400 | Invalid request payload | 
 | 401 | Invalid or missing token | 
 | 500 | Internal Server Error | 
-| 500 | Service Downstream | 
+| 504 | Gateway Timeout | 
